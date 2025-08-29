@@ -1,0 +1,15 @@
+# .gitignore
+
+# Python virtual environment
+venv/
+
+# Django-related files
+*.log
+*.sqlite3
+__pycache__/
+
+# IDE-specific files (e.g., VS Code)
+.vscode/
+
+# Environment variables
+.env
